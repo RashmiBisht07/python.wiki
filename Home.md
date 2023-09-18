@@ -1,0 +1,13 @@
+# ``````````````````` What is Python?```````````````````
+Python is a popular programming language. It was created by Guido van Rossum, and released in 1991.
+It is used for:
+ 1.  web development (server-side),
+ 2.  software development,
+ 3.  mathematics,
+ 4.  system scripting.
+### ____________________**Variables**____________________
+Variables are containers for storing data values.
+`x = 5`
+`y = "John"`
+`print(x)`
+`print(y)`
